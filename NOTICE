@@ -1,0 +1,38 @@
+lockedmutex-wallpapers
+======================
+
+License
+-------
+
+Repository code, build scripts and original artwork are licensed under the
+BSD 2-Clause License. See the LICENSE file for the full license text.
+
+FreeBSD trademark notice
+------------------------
+
+FreeBSD and the FreeBSD logo are registered trademarks of The FreeBSD
+Foundation. These wallpapers are unofficial fan art, not affiliated with or
+endorsed by The FreeBSD Foundation.
+
+The FreeBSD marks are not covered by the repository's BSD 2-Clause License, and
+no trademark rights are granted by it. Any use of the FreeBSD marks, including
+the recolored logos in the SVG sources and rendered PNGs, remains subject to
+The FreeBSD Foundation's Trademark Usage Terms and Conditions and Brand Assets
+guidelines:
+
+- https://freebsdfoundation.org/legal/trademark-usage-terms-and-conditions/
+- https://freebsdfoundation.org/brand/
+
+For permission to use the FreeBSD marks beyond personal use, contact
+trademark@freebsdfoundation.org.
+
+Third-party attribution
+-----------------------
+
+- FreeBSD logo geometry: FreeBSD-monochromatic.svg
+  (https://www.freebsd.org/images/FreeBSD-monochromatic.svg) and FreeBSD-logo.svg
+  from the freebsd/freebsd-doc repository, distributed by The FreeBSD Project
+  under its BSD-2-Clause-style COPYRIGHT notice.
+- Catppuccin color palette (Mocha and Latte): https://catppuccin.com/ (MIT).
+- Typography: none embedded; all lettering is vector outlines from the
+  official FreeBSD wordmark.
