@@ -1,0 +1,12 @@
+{
+  "mocha": {
+    "base": "#1e1e2e",
+    "text": "#cdd6f4",
+    "red": "#f38ba8",
+    "maroon": "#eba0ac"
+  },
+  "latte": {
+    "base": "#eff1f5",
+    "text": "#4c4f69"
+  }
+}
